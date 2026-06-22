@@ -1,0 +1,9 @@
+{ Семантическая ошибка: несоответствие типов в присваивании (bool := int) }
+program
+var
+  int a;
+  bool flag
+begin
+  a as 5;
+  flag as a
+end.

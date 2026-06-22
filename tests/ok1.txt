@@ -1,0 +1,15 @@
+{ Тест 1: базовые описания, присваивания, числа в разных системах счисления }
+program
+var
+  int a, b, c;
+  float x, y;
+  bool flag
+begin
+  a as 1010B;
+  b as 17O;
+  c as 1FH;
+  x as 3.14;
+  y as 2E3;
+  flag as true;
+  write(a, b, c, x, y, flag)
+end.

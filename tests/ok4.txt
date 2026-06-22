@@ -1,0 +1,17 @@
+{ Тест 4: цикл while, составной оператор с переводами строк как разделителями,
+  read, смешанные арифметические выражения int/float }
+program
+var
+  int n;
+  float total, x
+begin
+  read(n);
+  total as 0;
+  while n > 0 do
+  [
+    read(x)
+    total as total + x * 2 - 1
+    n as n - 1
+  ];
+  write(total)
+end.

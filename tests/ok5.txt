@@ -1,0 +1,26 @@
+{ Тест 5: все группы операций, not, действительные числа с порядком,
+  вложенные составные и условные операторы, вложенный комментарий-стиль }
+program
+var
+  int a, b, c;
+  float f1, f2;
+  bool p, q
+begin
+  a as 12D;
+  b as 1100B;
+  c as 17O;
+  f1 as .5E+2;
+  f2 as 10.25E-1;
+  p as (a > b) or (c <= a);
+  q as not p and (f1 < f2);
+  if p then
+  [
+    write(a)
+  ]
+  else
+  [
+    write(b) :
+    write(c)
+  ];
+  write(f1, f2, p, q)
+end.

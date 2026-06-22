@@ -1,0 +1,14 @@
+{ Тест 2: условный оператор if/else, операции сравнения и логические }
+program
+var
+  int a, b;
+  bool r
+begin
+  a as 5;
+  b as 10D;
+  if (a < b) and not (a = b) then
+    r as true
+  else
+    r as false;
+  write(r)
+end.

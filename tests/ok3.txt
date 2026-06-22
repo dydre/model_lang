@@ -1,0 +1,15 @@
+{ Тест 3: цикл for, составной оператор, ввод/вывод }
+program
+var
+  int i, sum;
+  float avg
+begin
+  sum as 0;
+  for i as 1 to 10 do
+  [
+    sum as sum + i :
+    write(i, sum)
+  ];
+  avg as sum / 10;
+  write(avg)
+end.
